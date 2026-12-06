@@ -6,22 +6,49 @@
   <title>Cardback Support</title>
   <style>
     :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
     body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #060d0f; color: #f1fffb; line-height: 1.65; }
-    main { max-width: 720px; margin: 40px auto; padding: 0 20px 60px; }
+    main { max-width: 780px; margin: 36px auto; padding: 0 20px 64px; }
+    nav { display: flex; flex-wrap: wrap; gap: 10px 16px; margin-bottom: 18px; font-size: 13px; }
+    nav a { color: #9ab5b0; text-decoration: none; font-weight: 600; }
+    nav a:hover, nav a.active { color: #5eead4; }
     .card { background: rgba(255,255,255,0.04); border: 1px solid rgba(183,236,226,0.16); border-radius: 16px; padding: 30px; }
     h1 { margin-top: 0; font-size: 28px; letter-spacing: -0.5px; }
+    h2, h3 { font-size: 17px; color: #5eead4; margin-top: 24px; margin-bottom: 8px; }
+    p { margin: 0 0 14px; }
+    ul { margin: 0 0 16px; padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    code { background: rgba(94,234,212,0.12); color: #99f6e4; padding: 2px 6px; border-radius: 6px; font-size: 0.92em; }
     a { color: #5eead4; }
+    hr { border: 0; border-top: 1px solid rgba(183,236,226,0.14); margin: 20px 0; }
     .meta { color: #9ab5b0; font-size: 14px; }
   </style>
 </head>
 <body>
   <main>
+    <nav>
+      <a href="./index.html">Overview</a>
+      <a href="./support.html" class="active">Support</a>
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./terms.html">Terms</a>
+      <a href="./eula.html">EULA</a>
+      <a href="./data-deletion.html">Data Deletion</a>
+    </nav>
     <div class="card">
       <h1>Cardback Support</h1>
-      <p><strong>Email Support:</strong> <a href="mailto:cardback.supportinfo@gmail.com?subject=Cardback%20Support%20Request">cardback.supportinfo@gmail.com</a><br />
-      <strong>Response Time:</strong> Within 24&ndash;48 hours</p>
-      <p>Need help restoring a Cardback Pro subscription, exporting or restoring your encrypted local vault backup, or checking a card benefit guide? Email us directly and we will respond within 24&ndash;48 hours.</p>
-      <p class="meta"><em>Note: Cardback is a local-first organizational tool and cannot submit insurance claims to card issuers on your behalf or override Benefit Administrator claim decisions.</em></p>
+      <p><strong>Last Updated:</strong> December 6, 2026<br />
+<strong>Email Support:</strong> <a href="mailto:cardback.supportinfo@gmail.com?subject=Cardback%20Support%20Request">cardback.supportinfo@gmail.com</a><br />
+<strong>Response Time:</strong> Within 24–48 hours<br />
+<strong>Public Support URL:</strong> <a href="https://karthikram21.github.io/cardback-catalog/support.html">https://karthikram21.github.io/cardback-catalog/support.html</a></p>
+      <p>Need help restoring a Cardback Pro subscription, exporting or decrypting a <code>.cardback</code> local vault backup, running a monthly statement audit, or checking a card benefit guide? Email us directly at <a href="mailto:cardback.supportinfo@gmail.com?subject=Cardback%20Support%20Request">cardback.supportinfo@gmail.com</a>.</p>
+      <hr />
+      <h3>Quick Troubleshooting</h3>
+      <ul>
+        <li><strong>Restore Cardback Pro:</strong> Open <strong>Profile -&gt; Subscription &amp; Plan -&gt; Restore Purchases</strong> using the same Apple ID or Google Play account.</li>
+        <li><strong>Try Sample Data:</strong> Open <strong>Profile -&gt; Local Data Vault &amp; Portability -&gt; Load Full Sample Data (All Features)</strong> to preview demo cards, statement audit lines, welcome bonuses, offers, travel perks, miles, and free-trial alerts.</li>
+        <li><strong>Delete All Local Data:</strong> Open <strong>Profile -&gt; Local Data Vault &amp; Portability -&gt; Delete Local Data</strong> or uninstall Cardback (<a href="https://karthikram21.github.io/cardback-catalog/data-deletion.html">Data Deletion Guide</a>).</li>
+      </ul>
+      <p><em>Note: Cardback is a 100% local-first organizational tool and cannot submit insurance claims or credit card disputes to issuers on your behalf or override Benefit Administrator decisions.</em></p>
     </div>
   </main>
 </body>

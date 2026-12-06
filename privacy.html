@@ -6,44 +6,61 @@
   <title>Cardback Privacy Policy</title>
   <style>
     :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
     body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #060d0f; color: #f1fffb; line-height: 1.65; }
-    main { max-width: 760px; margin: 40px auto; padding: 0 20px 60px; }
+    main { max-width: 780px; margin: 36px auto; padding: 0 20px 64px; }
+    nav { display: flex; flex-wrap: wrap; gap: 10px 16px; margin-bottom: 18px; font-size: 13px; }
+    nav a { color: #9ab5b0; text-decoration: none; font-weight: 600; }
+    nav a:hover, nav a.active { color: #5eead4; }
     .card { background: rgba(255,255,255,0.04); border: 1px solid rgba(183,236,226,0.16); border-radius: 16px; padding: 30px; }
     h1 { margin-top: 0; font-size: 28px; letter-spacing: -0.5px; }
-    h2 { font-size: 17px; color: #5eead4; margin-top: 24px; }
+    h2, h3 { font-size: 17px; color: #5eead4; margin-top: 24px; margin-bottom: 8px; }
+    p { margin: 0 0 14px; }
+    ul { margin: 0 0 16px; padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    code { background: rgba(94,234,212,0.12); color: #99f6e4; padding: 2px 6px; border-radius: 6px; font-size: 0.92em; }
     a { color: #5eead4; }
-    .meta { color: #9ab5b0; font-size: 14px; margin-bottom: 20px; }
     hr { border: 0; border-top: 1px solid rgba(183,236,226,0.14); margin: 20px 0; }
+    .meta { color: #9ab5b0; font-size: 14px; }
   </style>
 </head>
 <body>
   <main>
+    <nav>
+      <a href="./index.html">Overview</a>
+      <a href="./support.html">Support</a>
+      <a href="./privacy.html" class="active">Privacy Policy</a>
+      <a href="./terms.html">Terms</a>
+      <a href="./eula.html">EULA</a>
+      <a href="./data-deletion.html">Data Deletion</a>
+    </nav>
     <div class="card">
       <h1>Cardback Privacy Policy</h1>
-      <div class="meta">
-        <strong>Last Updated:</strong> November 29, 2026 &middot;
-        <strong>App Version:</strong> 1.0.0 &middot;
-        <strong>Contact:</strong> <a href="mailto:cardback.supportinfo@gmail.com">cardback.supportinfo@gmail.com</a>
-      </div>
-      <p>Cardback ("we", "our", or "the App") is built on a <strong>100% local-first privacy architecture</strong>. Your payment card names, purchase logs, receipt photos, damage evidence, serial numbers, and claim dossiers remain stored exclusively on your device.</p>
+      <p><strong>Last Updated:</strong> December 6, 2026<br />
+<strong>App Version:</strong> 1.0.0<br />
+<strong>Support &amp; Privacy Contact:</strong> cardback.supportinfo@gmail.com<br />
+<strong>Public Policy URL:</strong> <a href="https://karthikram21.github.io/cardback-catalog/privacy.html">https://karthikram21.github.io/cardback-catalog/privacy.html</a></p>
+      <p>Cardback (&quot;we&quot;, &quot;our&quot;, or &quot;the App&quot;) is built on a <strong>100% local-first privacy architecture</strong>. Your payment card names, purchase logs, receipt photos, damage evidence, serial numbers, welcome bonus trackers, merchant offers, loyalty balances, free-trial alerts, and claim dossiers remain stored exclusively on your device.</p>
       <hr />
-      <h2>1. Zero Bank Logins &amp; Local-Only Storage</h2>
-      <p>Cardback never asks for bank credentials, Plaid links, Social Security Numbers, or full 16-digit card numbers. All tracked purchases, card benefit selections, statement credit progress, and claim packets stay stored locally on your device.</p>
-      <h2>2. On-Device Receipt Scanning</h2>
-      <p>When you attach or paste a receipt photo, PDF, or confirmation text, field parsing runs <strong>100% on-device</strong>. Zero receipt images or financial metadata are transmitted to third-party OCR APIs or Cardback cloud servers.</p>
-      <h2>3. Camera, Photos, Files &amp; Notifications Permissions</h2>
+      <h3>1. Zero Bank Logins &amp; Local-Only Storage</h3>
+      <p>Cardback never requests bank credentials, Plaid links, Social Security Numbers, or full 16-digit card numbers. All tracked purchases, card benefit selections, statement credit progress, monthly statement audit lines, travel passport flags, and claim packets stay stored locally on your device.</p>
+      <h3>2. On-Device Receipt, Barcode &amp; Statement Scanning</h3>
+      <p>When you attach a receipt photo, pick a PDF/CSV/text statement, scan a product barcode/UPC, or paste confirmation text, all parsing runs <strong>100% on-device</strong>. Zero receipt images, statement files, or financial metadata are transmitted to third-party OCR APIs or Cardback cloud servers.</p>
+      <h3>3. Camera, Photos, Files &amp; Notifications Permissions</h3>
       <ul>
-        <li><strong>Camera, Photos &amp; Document Picker:</strong> Used solely when you attach receipts, statement proofs, or evidence photos to a tracked purchase or claim PDF packet.</li>
-        <li><strong>Local Notifications:</strong> Scheduled directly on your device to alert you before merchant return windows, credit card protection cutoffs, extended warranties, or annual fee renewals arrive.</li>
+        <li><strong>Camera, Photo Library &amp; Document Picker:</strong> Used solely when you scan barcodes or attach receipts, statement proofs, and evidence photos to a tracked purchase or PDF claim dossier.</li>
+        <li><strong>Local Notifications:</strong> Scheduled directly on your device (<code>&lt;= 60</code> prioritized local alerts) to warn you ahead of delivery-calibrated return windows, credit card purchase protection cutoffs (e.g., Day 60 / Day 76 / Day 83), extended warranties, free-trial billing dates, loyalty mile expirations, and card fee renewals.</li>
       </ul>
-      <h2>4. Zero Ad Trackers &amp; Zero Data Selling</h2>
-      <p>Cardback contains zero third-party advertising SDKs, behavioral tracking pixels, or data-broker integrations.</p>
-      <h2>5. Subscriptions &amp; In-App Purchases</h2>
-      <p>Cardback Pro subscriptions (<code>$19.99/year</code> and <code>$4.99/month</code>, with a 7-day free trial) are processed exclusively by Apple App Store or Google Play and verified via RevenueCat using anonymous app-user tokens without selling or profiling your purchase history.</p>
-      <h2>6. Data Portability &amp; Erasure</h2>
-      <p>You own your records. You can export a local or passphrase-encrypted <code>.cardback</code> vault backup, restore from backup, or erase everything at any time from <strong>Profile &rarr; Local Data Vault &amp; Portability</strong>, or delete the app to remove all sandboxed local data.</p>
-      <h2>7. Contact</h2>
-      <p>For privacy questions or support, email <a href="mailto:cardback.supportinfo@gmail.com">cardback.supportinfo@gmail.com</a>.</p>
+      <h3>4. Household Sharing &amp; Carrier Lookup</h3>
+      <p>Household (P2) card-stack exports and generated Price-Drop / FCBA (<code>15 U.S.C. § 1666</code>) dispute letters are initiated only when you explicitly tap Share or Export. Optional package tracking links open your browser search only when tapped.</p>
+      <h3>5. Zero Ad Trackers &amp; Zero Data Selling</h3>
+      <p>Cardback contains zero third-party advertising SDKs, behavioral tracking pixels, or data-broker integrations. Anonymized card catalog definitions update read-only from our public JSON feed without uploading user data.</p>
+      <h3>6. Subscriptions &amp; In-App Purchases</h3>
+      <p>Cardback Pro subscriptions (<code>$19.99/year</code>, <code>$4.99/month</code>, with a 7-day free trial) are processed exclusively by Apple App Store or Google Play and verified via RevenueCat using anonymous app-user tokens without selling or profiling your purchase history. Pro entitlement state is cached securely on-device.</p>
+      <h3>7. Data Portability &amp; Erasure</h3>
+      <p>You own your records. You can export a local or passphrase-encrypted <code>.cardback</code> vault backup (with bundled receipt/evidence files up to 15 MB), restore from backup, or erase everything at any time from <strong>Profile -&gt; Local Data Vault &amp; Portability</strong>, or delete the app to erase all sandboxed local data.</p>
+      <h3>8. Contact</h3>
+      <p>For privacy questions, data-deletion inquiries, or support, email <strong>cardback.supportinfo@gmail.com</strong> or visit <a href="https://karthikram21.github.io/cardback-catalog/support.html">https://karthikram21.github.io/cardback-catalog/support.html</a>.</p>
     </div>
   </main>
 </body>

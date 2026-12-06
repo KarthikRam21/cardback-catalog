@@ -3,34 +3,49 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Cardback Data Deletion Instructions</title>
+  <title>Cardback Data Deletion</title>
   <style>
     :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
     body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #060d0f; color: #f1fffb; line-height: 1.65; }
-    main { max-width: 760px; margin: 40px auto; padding: 0 20px 60px; }
+    main { max-width: 780px; margin: 36px auto; padding: 0 20px 64px; }
+    nav { display: flex; flex-wrap: wrap; gap: 10px 16px; margin-bottom: 18px; font-size: 13px; }
+    nav a { color: #9ab5b0; text-decoration: none; font-weight: 600; }
+    nav a:hover, nav a.active { color: #5eead4; }
     .card { background: rgba(255,255,255,0.04); border: 1px solid rgba(183,236,226,0.16); border-radius: 16px; padding: 30px; }
     h1 { margin-top: 0; font-size: 28px; letter-spacing: -0.5px; }
-    h2 { font-size: 17px; color: #5eead4; margin-top: 24px; }
+    h2, h3 { font-size: 17px; color: #5eead4; margin-top: 24px; margin-bottom: 8px; }
+    p { margin: 0 0 14px; }
+    ul { margin: 0 0 16px; padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    code { background: rgba(94,234,212,0.12); color: #99f6e4; padding: 2px 6px; border-radius: 6px; font-size: 0.92em; }
     a { color: #5eead4; }
+    hr { border: 0; border-top: 1px solid rgba(183,236,226,0.14); margin: 20px 0; }
+    .meta { color: #9ab5b0; font-size: 14px; }
   </style>
 </head>
 <body>
   <main>
+    <nav>
+      <a href="./index.html">Overview</a>
+      <a href="./support.html">Support</a>
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./terms.html">Terms</a>
+      <a href="./eula.html">EULA</a>
+      <a href="./data-deletion.html" class="active">Data Deletion</a>
+    </nav>
     <div class="card">
-      <h1>Cardback Data Deletion Instructions</h1>
-      <p><strong>App Name:</strong> Cardback &middot; <strong>Contact:</strong> <a href="mailto:cardback.supportinfo@gmail.com">cardback.supportinfo@gmail.com</a></p>
-      <p>Cardback does not require accounts or store your wallet cards, receipts, photos, serial numbers, or claims on any cloud server. All personal tracking data stays locally on your device.</p>
-      <h2>How to Delete Your Data</h2>
-      <ol>
-        <li><strong>In-App Local Deletion:</strong> Open <strong>Cardback &rarr; Profile &rarr; Local Data Vault &amp; Portability &rarr; Delete Local Data</strong>, and choose <em>Delete Items Only</em> or <em>Erase Everything &amp; Reset</em>.</li>
-        <li><strong>Full App Removal:</strong> Uninstalling Cardback from iOS or Android permanently deletes all sandboxed app storage from your device.</li>
-        <li><strong>Anonymous Subscription Identifiers:</strong> If you used Cardback Pro and want your anonymous RevenueCat app-user ID (<code>$RCAnonymousID</code>) removed, email <a href="mailto:cardback.supportinfo@gmail.com?subject=Cardback%20Data%20Deletion%20Request">cardback.supportinfo@gmail.com</a> with your order receipt/date.</li>
-      </ol>
-      <h2>Data Deleted vs. Retained</h2>
+      <h1>Cardback Data Deletion</h1>
+      <p class="meta"><strong>Local-First Architecture:</strong> Cardback stores zero user accounts, card credentials, receipts, or claim records on remote servers.</p>
+      <hr />
+      <h2>Delete Everything On-Device Instantly</h2>
       <ul>
-        <li><strong>Deleted immediately:</strong> All selected card guides, last-4 digits, annual fees, purchases, receipt files, evidence photos, statement proofs, claim packets, and scheduled alerts stored on-device.</li>
-        <li><strong>Retained by Platform Store:</strong> Apple App Store and Google Play retain statutory payment and subscription billing records independently under their own retention policies.</li>
+        <li>Open Cardback &rarr; <strong>Profile</strong> &rarr; <strong>Local Data Vault &amp; Portability</strong>.</li>
+        <li>Tap <strong>Delete Local Data</strong> and choose <em>Delete Items Only</em> or <em>Erase Everything &amp; Reset</em>.</li>
+        <li>Uninstalling Cardback from iOS or Android permanently deletes all sandboxed app storage as well.</li>
       </ul>
+      <h2>Need Assistance?</h2>
+      <p>Email <a href="mailto:cardback.supportinfo@gmail.com?subject=Cardback%20Data%20Deletion%20Request">cardback.supportinfo@gmail.com</a> with any privacy or deletion question.</p>
     </div>
   </main>
 </body>
