@@ -1,43 +1,48 @@
 {
   "version": "2026.11.27-bundled",
-  "updatedAt": "2026-12-07T03:30:19.874Z",
+  "updatedAt": "2026-12-07T03:50:20.625Z",
   "totalCards": 417,
   "feedUrl": "https://raw.githubusercontent.com/KarthikRam21/cardback-catalog/main/cards.json",
   "shards": {
     "gb": {
       "version": "2026.11.27-bundled",
-      "totalCards": 28,
+      "totalCards": 36,
       "feedUrl": "https://raw.githubusercontent.com/KarthikRam21/cardback-catalog/main/shards/gb.json"
     },
     "eu": {
       "version": "2026.11.27-bundled",
-      "totalCards": 38,
+      "totalCards": 62,
       "feedUrl": "https://raw.githubusercontent.com/KarthikRam21/cardback-catalog/main/shards/eu.json"
     },
     "in": {
       "version": "2026.11.27-bundled",
-      "totalCards": 26,
+      "totalCards": 30,
       "feedUrl": "https://raw.githubusercontent.com/KarthikRam21/cardback-catalog/main/shards/in.json"
     },
     "apac": {
       "version": "2026.11.27-bundled",
-      "totalCards": 29,
+      "totalCards": 54,
       "feedUrl": "https://raw.githubusercontent.com/KarthikRam21/cardback-catalog/main/shards/apac.json"
     },
     "jp": {
       "version": "2026.11.27-bundled",
-      "totalCards": 19,
+      "totalCards": 23,
       "feedUrl": "https://raw.githubusercontent.com/KarthikRam21/cardback-catalog/main/shards/jp.json"
     },
     "latam": {
       "version": "2026.11.27-bundled",
-      "totalCards": 19,
+      "totalCards": 23,
       "feedUrl": "https://raw.githubusercontent.com/KarthikRam21/cardback-catalog/main/shards/latam.json"
     },
     "ae": {
       "version": "2026.11.27-bundled",
-      "totalCards": 11,
+      "totalCards": 20,
       "feedUrl": "https://raw.githubusercontent.com/KarthikRam21/cardback-catalog/main/shards/ae.json"
+    },
+    "cn": {
+      "version": "2026.11.27-bundled",
+      "totalCards": 21,
+      "feedUrl": "https://raw.githubusercontent.com/KarthikRam21/cardback-catalog/main/shards/cn.json"
     }
   }
 }
